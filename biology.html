@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Biology Subject</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    body {
+      background: #fefce8;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .chapter {
+      background: linear-gradient(to right, #22c55e, #15803d);
+      color: white;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .chapter:hover {
+      background: linear-gradient(to right, #16a34a, #166534);
+    }
+
+    .chapter-content {
+      display: none;
+      margin: 10px auto;
+      width: 90%;
+    }
+
+    video, img {
+      width: 100%;
+      max-width: 600px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>🧬 Biology Subject</h1>
+
+  <!-- Chapter 1 -->
+  <div class="chapter" onclick="toggleChapter('cell')">📘 Chapter 1: Cell</div>
+  <div id="cell" class="chapter-content">
+    <video controls src="../assets/videos/biology_cell1.mp4"></video>
+    <img src="../assets/images/biology_cell1.jpg" alt="Cell Image">
+  </div>
+
+  <!-- Chapter 2 -->
+  <div class="chapter" onclick="toggleChapter('genetics')">📘 Chapter 2: Genetics</div>
+  <div id="genetics" class="chapter-content">
+    <video controls src="../assets/videos/biology_genetics1.mp4"></video>
+    <img src="../assets/images/biology_genetics1.jpg" alt="Genetics Image">
+  </div>
+
+  <script>
+    function toggleChapter(id) {
+      const content = document.getElementById(id);
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>

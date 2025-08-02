@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Learning Hub</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 50px 20px;
+      color: #fff;
+    }
+    h1 {
+      font-size: 60px;
+      margin-bottom: 60px;
+      text-shadow: 0 0 10px #fff, 0 0 20px #fbc2eb;
+    }
+    
+    .subjects {
+        font-family: 'Arial Black',Gadget,sans-serif;
+    color:black;
+      width: 700px;
+      height: 300px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 30px;
+      box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+   
+    .left {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.bottom-left{position: fixed;
+    right: px;
+    bottom:175px;}
+
+.top-center{
+    position: absolute;
+    top: 17px;
+    left: 35%;
+}
+.full-center{
+    position: absolute;
+    top: 30%;
+    left:35%;
+    
+}
+.middle-below{
+    position: absolute;
+    left: 35%;
+    bottom:80px;
+}
+
+.left-below{
+    position: absolute;
+    
+    bottom: 80px;
+    display: flex;
+}
+.right {
+    position: absolute;
+  display: flex;
+ top: 15px;
+ right: 9%;
+ 
+ 
+}
+
+
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+    a.subject-link {
+        font-family: 'Poppins',sans-serif;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: #222;
+      letter-spacing: 0.02em;
+      font-size: 28px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: px;
+      background: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    a.subject-link:hover {
+      background: rgba(0, 0, 0, 0.4);
+      box-shadow: 
+      0 0 40px rgba(255,215,0,0.1)
+     
+   
+    }
+    a.subject-link span.icon {
+      font-size: 28px;
+      margin-right: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome</h1>
+
+<div class="subjects">   <div class="group left">   <!-- left side-->
+  <a href="bangla.html" class="subject-link">📝 Bangla</a>
+
+</div>
+<dis class="bottom-left">
+    <a href="english.html" class="subject-link">📚 English</a></dis>
+<!--top-center-->
+<div class="top-center"> 
+  <a href="physics.html" class="subject-link">🧬Physics</a>
+</div>
+<!--full center-->
+<div class="full-center"> 
+  <a href="chemistry.html" class="subject-link">🧬Chemistry</a>
+</div>
+<!--higher math-->
+<div class="middle-below"> 
+  
+  <a href="math.html" class="subject-link">➕ Higher Math</a></div>
+   <!-- right side -->
+<div class="group right"> 
+  <a href="ict.html" class="subject-link">💻 ICT</a>
+</div>
+<!--left-below-->
+<div class="left-below"> 
+  <a href="biology.html" class="subject-link">🧬 Biology</a>
+</div>
+
+
+    
+</div>
+</div>
+ </body>
+</html>

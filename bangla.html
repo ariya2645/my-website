@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bangla Subject</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    body {
+      background: #fff1f2;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .chapter {
+      background: linear-gradient(to right, #f59e0b, #b45309);
+      color: white;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .chapter:hover {
+      background: linear-gradient(to right, #d97706, #92400e);
+    }
+
+    .chapter-content {
+      display: none;
+      margin: 10px auto;
+      width: 90%;
+    }
+
+    video, img {
+      width: 100%;
+      max-width: 600px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>📘 Bangla Subject</h1>
+
+  <!-- Chapter 1 -->
+  <div class="chapter" onclick="toggleChapter('kobita')">📖 Chapter 1: Kobita</div>
+  <div id="kobita" class="chapter-content">
+    <video controls src="../assets/videos/bangla_kobita1.mp4"></video>
+    <img src="../assets/images/bangla_kobita1.jpg" alt="Kobita Image">
+  </div>
+
+  <!-- Chapter 2 -->
+  <div class="chapter" onclick="toggleChapter('golpo')">📖 Chapter 2: Golpo</div>
+  <div id="golpo" class="chapter-content">
+    <video controls src="../assets/videos/bangla_golpo1.mp4"></video>
+    <img src="../assets/images/bangla_golpo1.jpg" alt="Golpo Image">
+  </div>
+
+  <script>
+    function toggleChapter(id) {
+      const content = document.getElementById(id);
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>

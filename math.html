@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Higher Math Subject</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    body {
+      background: #fff7ed;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .chapter {
+      background: linear-gradient(to right, #10b981, #047857);
+      color: white;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .chapter:hover {
+      background: linear-gradient(to right, #059669, #065f46);
+    }
+
+    .chapter-content {
+      display: none;
+      margin: 10px auto;
+      width: 90%;
+    }
+
+    video, img {
+      width: 100%;
+      max-width: 600px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>📐 Higher Math Subject</h1>
+
+  <!-- Chapter 1 -->
+  <div class="chapter" onclick="toggleChapter('algebra')">📘 Chapter 1: Algebra</div>
+  <div id="algebra" class="chapter-content">
+    <video controls src="../assets/videos/math_algebra1.mp4"></video>
+    <img src="../assets/images/math_algebra1.jpg" alt="Algebra Image">
+  </div>
+
+  <!-- Chapter 2 -->
+  <div class="chapter" onclick="toggleChapter('geometry')">📘 Chapter 2: Geometry</div>
+  <div id="geometry" class="chapter-content">
+    <video controls src="../assets/videos/math_geometry1.mp4"></video>
+    <img src="../assets/images/math_geometry1.jpg" alt="Geometry Image">
+  </div>
+
+  <script>
+    function toggleChapter(id) {
+      const content = document.getElementById(id);
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>

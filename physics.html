@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Physics Subject</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    body {
+      background: #eef2ff;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .chapter {
+      background: linear-gradient(to right, #6366f1, #4338ca);
+      color: white;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 10px;
+      width: 80%;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .chapter:hover {
+      background: linear-gradient(to right, #4f46e5, #3730a3);
+    }
+
+    .chapter-content {
+      display: none;
+      margin: 10px auto;
+      width: 90%;
+    }
+
+    video, img {
+      width: 100%;
+      max-width: 600px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>🔭 Physics Subject</h1>
+
+  <!-- Chapter 1 -->
+  <div class="chapter" onclick="toggleChapter('motion')">📘 Chapter 1: Motion</div>
+  <div id="motion" class="chapter-content">
+    <video controls src="../assets/videos/physics_motion1.mp4"></video>
+    <img src="../assets/images/physics_motion1.jpg" alt="Motion Image">
+  </div>
+
+  <!-- Chapter 2 -->
+  <div class="chapter" onclick="toggleChapter('force')">📘 Chapter 2: Force</div>
+  <div id="force" class="chapter-content">
+    <video controls src="../assets/videos/physics_force1.mp4"></video>
+    <img src="../assets/images/physics_force1.jpg" alt="Force Image">
+  </div>
+
+  <script>
+    function toggleChapter(id) {
+      const content = document.getElementById(id);
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
